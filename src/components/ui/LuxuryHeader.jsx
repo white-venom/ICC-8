@@ -33,18 +33,6 @@ export function LuxuryHeader({ audioActive, onToggleAudio, onExploreClick }) {
           />
         </div>
 
-        {/* Ultra-Attractive Harmonized Brand Typography */}
-        <div className="flex flex-col">
-          <span className="font-serif text-2xl md:text-3xl tracking-[0.2em] font-light gold-gradient-text group-hover:brightness-125 transition-all duration-300 drop-shadow-[0_2px_10px_rgba(212,175,55,0.2)]">
-            INK & COTTON
-          </span>
-          <div className="flex items-center gap-2 mt-0.5">
-            <span className="h-px w-6 bg-gradient-to-r from-luxury-gold to-transparent" />
-            <span className="font-serif text-xs md:text-sm tracking-[0.55em] text-luxury-gold uppercase font-normal drop-shadow">
-              CLUB
-            </span>
-          </div>
-        </div>
       </div>
 
       {/* Floating Minimal Navigation */}
