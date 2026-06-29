@@ -111,14 +111,6 @@ export function IntroSequence({ onComplete, audioActive, onToggleAudio }) {
             </div>
           </div>
 
-          <motion.h1
-            className="font-serif text-4xl md:text-5xl tracking-[0.25em] gold-gradient-text uppercase font-light drop-shadow-lg"
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.8, duration: 1 }}
-          >
-            Ink & Cotton Club
-          </motion.h1>
 
           <motion.p
             className="mt-3 text-xs tracking-[0.45em] text-luxury-ivory/70 uppercase font-medium"
